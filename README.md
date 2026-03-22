@@ -1,17 +1,29 @@
-# YouTube Focus Mode
+### 🎯 YouTube Focus Mode
+A browser extension designed to help you stay intentional and distraction-free on YouTube.
+It removes algorithm-driven recommendations so you only watch what you actually came for.
 
-A Chrome extension tailored to helping users stay focused and intentional while on YouTube. It removes distracting recommendations but permits searching.
+#### 🚀 Features
+- 🧠 **Intent-First Experience:** Replaces the YouTube homepage with a clean focus prompt, eliminating the endless scroll trap.
+- 🚫 **No Sidebar Distractions:** Removes the “Up Next” and recommended videos while watching.
+- 🎬 **End-Screen Blocking:** Prevents distracting video suggestions that appear after a video ends.
+- ⚡ **Lightweight & Fast:** Runs instantly without impacting performance.
+- 🛠️ **Clean Configuration UI:** Simple and minimal popup dashboard accessible from the browser toolbar.
+- 🔒 **Privacy-Friendly:** No tracking, no analytics, no data collection—everything runs locally.
 
-## Features
-- **Homepage Replacement:** Drops the feed algorithm entirely and replaces the screen with a focus prompt.
-- **Sidebar Elimination:** Eliminates the sidebar "Up next" suggestions during viewing mode.
-- **End-Screen Suggestions Blocking:** Stops the video recommendations that overlay onto a video when it finishes.
-- **Clean Configuration UI:** A minimal dashboard available via click on the Chrome tray icon.
 
-## Setup Instructions for Development
-1. Clone the repository into `youtube-focus-mode`
-2. Open Chrome browser and go to `chrome://extensions`
-3. Make sure Developer Mode is **toggled ON** in the top right.
-4. Click `Load Unpacked` in the top left.
-5. Choose the directory you just cloned.
-6. The extension is now successfully installed. 
+### 💡 Why Use This?
+You open YouTube with a purpose…
+…but end up watching something completely different.
+
+#### YouTube Focus Mode helps you:
+- Stay aligned with your original intent
+- Avoid algorithm rabbit holes
+- Save time and improve productivity
+
+#### 🧪 Setup Instructions (Development)
+- Open Firefox and go to:
+```about:debugging```
+- Click This Firefox
+- Click Load Temporary Add-on
+- Select the manifest.json file
+✅ Extension will load temporarily
